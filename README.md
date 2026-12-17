@@ -11,6 +11,7 @@
 | [0217-contains-duplicate](https://github.com/sowmiya1602/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/sowmiya1602/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/sowmiya1602/leetcode/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/sowmiya1602/leetcode/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/sowmiya1602/leetcode/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 | [3876-construct-uniform-parity-array-ii](https://github.com/sowmiya1602/leetcode/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/sowmiya1602/leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
@@ -61,6 +62,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/sowmiya1602/leetcode/tree/main/0268-missing-number/) | Easy |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/sowmiya1602/leetcode/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/sowmiya1602/leetcode/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 | [3876-construct-uniform-parity-array-ii](https://github.com/sowmiya1602/leetcode/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 ## String
@@ -83,6 +85,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1603-design-parking-system](https://github.com/sowmiya1602/leetcode/tree/main/1603-design-parking-system/) | Easy |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/sowmiya1602/leetcode/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -103,4 +106,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/sowmiya1602/leetcode/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/sowmiya1602/leetcode/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/sowmiya1602/leetcode/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 <!---LeetCode Topics End-->
